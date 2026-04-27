@@ -1,0 +1,11 @@
+torch
+torchvision
+torchaudio
+transformers
+diffusers
+accelerate
+datasets
+pillow
+opencv-python
+matplotlib
+streamlit
